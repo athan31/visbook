@@ -1,0 +1,148 @@
+/* Styling Dasar */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f4f8; /* Warna latar belakang cerah */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+/* Header (Navbar) - Nuansa Maskapai */
+.navbar {
+    background-color: #004d99; /* Biru tua maskapai */
+    color: white;
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.navbar a:hover {
+    background-color: #003366; /* Biru lebih gelap saat hover */
+}
+
+h1 {
+    color: #004d99;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 40px;
+    color: #555;
+}
+
+/* Kartu Navigasi (Dashboard) */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1); /* Efek bayangan seperti panel kontrol */
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-left: 5px solid;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card h2 {
+    margin-top: 0;
+    color: #004d99;
+    font-size: 1.4em;
+}
+
+/* Pewarnaan Kartu Berdasarkan Fungsi (Pesawat) */
+.arrival-card { border-color: #4CAF50; /* Hijau - Pendaratan Aman */ }
+.cargo-card { border-color: #FF9800; /* Oranye - Logistik/Kargo */ }
+.dispatch-card { border-color: #2196F3; /* Biru Muda - Kontrol/Disposisi */ }
+
+.action-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 8px 15px;
+    background-color: #004d99;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Status Board */
+.live-status {
+    background-color: #e3f2fd; /* Biru sangat muda */
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #bbdefb;
+    text-align: center;
+}
+
+.live-status h2 {
+    color: #004d99;
+    font-size: 1.2em;
+    border-bottom: 2px solid #a4c6e9;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.live-status strong {
+    color: #d32f2f; /* Merah atau warna perhatian */
+    font-size: 1.1em;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    background-color: #004d99;
+    color: white;
+    font-size: 0.9em;
+}
+
+/* Media Query untuk Responsif */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+    .navbar nav {
+        margin-top: 10px;
+    }
+    .navbar a {
+        margin: 5px;
+    }
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,14 @@
+# Force option.php as the default entry point
+DirectoryIndex option.php
+
+# Redirect folder access to option.php
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /projekvisitorbook/
+    
+    # If accessing the root folder without a file, redirect to option.php
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^index\.php$ option.php [L]
+    RewriteRule ^$ option.php [L]
+</IfModule>
